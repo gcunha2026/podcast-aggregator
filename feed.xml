@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:48:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:25:06 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -2912,6 +2912,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/229703221/9f01af79dfbe4af422a79ef82db090ff.mp3" length="594953" type="audio/mpeg"/>
       <pubDate>Thu, 17 Dec 2026 06:47:19 +0000</pubDate>
       <itunes:duration>50</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 18/12: Aave, Kraken, Eigen e Mercado Bitcoin</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-1812-aave-kraken-eigen</link>
+      <description>&lt;p&gt;A Aave bateu recorde de receita em dezembro, e o mês nem acabou.&lt;/p&gt;&lt;p&gt;A Kraken anunciou tokens ligados a ações de empresas de capital fechado, para quem não é dos EUA.&lt;/p&gt;&lt;p&gt;A Eigen Labs mudou o foco para AI e propôs parar de emitir EIGEN novo.&lt;/p&gt;&lt;p&gt;E o Mercado Bitcoin liberou a maior parte dos saques e cobra anuidade a partir de domingo.&lt;/p&gt;&lt;p&gt;Os detalhes e os links estão no Diário da Lupa. É grátis, é só criar sua conta:&lt;/p&gt;&lt;p&gt;&lt;a href="https://fintrender.com/pt/lupa/diario?utm_source=podcast&amp;#38;utm_medium=audio&amp;#38;utm_campaign=diario&amp;#38;utm_content=20261218-episodio" target="_blank"&gt;https://fintrender.com/pt/lupa/diario?utm_source=podcast&amp;amp;utm_medium=audio&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261218-episodio&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:229873789</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/229873789/e747b734c385fe2e3a47ad03c4ace39a.mp3" length="824692" type="audio/mpeg"/>
+      <pubDate>Fri, 18 Dec 2026 10:23:44 +0000</pubDate>
+      <itunes:duration>69</itunes:duration>
     </item>
   </channel>
 </rss>
