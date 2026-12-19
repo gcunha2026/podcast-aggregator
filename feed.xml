@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:25:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:16:05 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -2921,6 +2921,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/229873789/e747b734c385fe2e3a47ad03c4ace39a.mp3" length="824692" type="audio/mpeg"/>
       <pubDate>Fri, 18 Dec 2026 10:23:44 +0000</pubDate>
       <itunes:duration>69</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 19/12: SEC, Circle, IRS e o projeto das corretoras</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-1912-sec-circle-irs</link>
+      <description>&lt;p&gt;A equipe da SEC, a CVM americana, não vai pedir punição se a Equiniti, que registra acionistas nos Estados Unidos, transformar ações em tokens sem novo registro. A Circle, empresa americana que emite o USDC, passou a emitir a stablecoin direto na Canton, rede voltada a instituições financeiras. O IRS, a Receita Federal americana, liberou quem paga rendimentos de staking a estrangeiros de reter 30% de imposto na fonte. E no Brasil, o projeto de lei que separa o dinheiro dos clientes do caixa das corretoras de cripto foi para a sanção do presidente da República.&lt;/p&gt;&lt;p&gt;Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261219-podcast&lt;/p&gt;&lt;p&gt;Quem apresenta é o GCunhAÍ, o avatar do Gustavo Cunha. A curadoria é dele.&lt;/p&gt;&lt;p&gt;Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:230010444</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/230010444/c9ccc225cea0d19319dbf31d2d301a8b.mp3" length="713390" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 09:14:30 +0000</pubDate>
+      <itunes:duration>59</itunes:duration>
     </item>
   </channel>
 </rss>
