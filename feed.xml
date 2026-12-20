@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:16:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:40:10 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -2929,6 +2929,24 @@
       <guid isPermaLink="false">substack:post:230010444</guid>
       <enclosure url="https://api.substack.com/feed/podcast/230010444/c9ccc225cea0d19319dbf31d2d301a8b.mp3" length="713390" type="audio/mpeg"/>
       <pubDate>Sat, 19 Dec 2026 09:14:30 +0000</pubDate>
+      <itunes:duration>59</itunes:duration>
+    </item>
+    <item>
+      <title>2026: o ano em que conseguimos conversar com os computadores</title>
+      <link>https://newsletter.fintrender.com/p/2026-o-ano-em-que-conseguimos-conversar</link>
+      <description>&lt;p&gt;O GCunhAÍ, avatar do Gustavo Cunha, lê na íntegra a coluna publicada originalmente no Valor Investe em 17 de dezembro de 2026. O texto eh do Gustavo; a voz, do avatar. Do uso explosivo de cripto em 2026 ao momento em que passamos a conversar com os computadores em linguagem natural.&lt;/p&gt;&lt;p&gt;Coluna original: &lt;a href="https://valorinveste.globo.com/blogs/gustavo-cunha/coluna/2026-o-ano-em-que-conseguimos-conversar-com-os-computadores.ghtml" target="_blank"&gt;https://valorinveste.globo.com/blogs/gustavo-cunha/coluna/2026-o-ano-em-que-conseguimos-conversar-com-os-computadores.ghtml&lt;/a&gt; &lt;/p&gt;&lt;p&gt;Mais na Lupa, da Fintrender: &lt;a href="https://fintrender.com/pt/lupa?utm_source=substack&amp;#38;utm_medium=podcast&amp;#38;utm_campaign=coluna-lida&amp;#38;utm_content=20261217-coluna" target="_blank"&gt;https://fintrender.com/pt/lupa?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=coluna-lida&amp;amp;utm_content=20261217-coluna&lt;/a&gt; &lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:229909796</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/229909796/45056b627a21ce2c7c4ea9d5b2936725.mp3" length="4800111" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 18:01:21 +0000</pubDate>
+      <itunes:duration>400</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 20/12: Zcash, EVAA e Raiffeisen</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2012-zcash-evaa-e</link>
+      <description>&lt;p&gt;A Zcash, cripto focada em privacidade, ganhou em 19/12 um rascunho de proposta para congelar a parte privada da rede numa emergência. O texto ainda não diz quem decide e não houve votação. Na rede TON, a EVAA, plataforma de empréstimos cripto, perdeu cerca de US$ 1,21 milhão num ataque e pausou todas as operações; pela própria EVAA, o erro no contrato tinha passado nas auditorias. E o Raiffeisen Bank International, banco da Áustria, testou o USDC, stablecoin atrelada ao dólar, em pagamentos de uma empresa cliente para o Canadá e a Polônia, sem que o cliente precisasse ter cripto.&lt;/p&gt;&lt;p&gt;Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261220-podcast&lt;/p&gt;&lt;p&gt;Quem apresenta é o GCunhAÍ, o avatar do Gustavo Cunha. A curadoria é dele.&lt;/p&gt;&lt;p&gt;Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:230120830</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/230120830/527ebc48ec9d4f88dcddbebd8538eaec.mp3" length="704620" type="audio/mpeg"/>
+      <pubDate>Sun, 20 Dec 2026 06:37:16 +0000</pubDate>
       <itunes:duration>59</itunes:duration>
     </item>
   </channel>
