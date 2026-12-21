@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:40:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:37:37 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -2948,6 +2948,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/230120830/527ebc48ec9d4f88dcddbebd8538eaec.mp3" length="704620" type="audio/mpeg"/>
       <pubDate>Sun, 20 Dec 2026 06:37:16 +0000</pubDate>
       <itunes:duration>59</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 21/12: Kakao Pay, SEC e Grayscale</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2112-kakao-pay-sec</link>
+      <description>&lt;p&gt;A Kakao Pay, carteira digital da Coreia do Sul, anunciou em 21/12 um acordo com a Coinbase, corretora de cripto dos Estados Unidos, para estudar uma stablecoin em won, a moeda coreana. É estudo, sem data de lançamento. Em 20/12, o Senado dos Estados Unidos confirmou dois novos comissários para a SEC, a CVM americana, e dois para a CFTC, que regula derivativos no país. A Aptos, rede blockchain, aprovou um novo tipo de assinatura resistente a computador quântico, que ainda falta ativar. E a Grayscale, gestora de cripto dos Estados Unidos, diz no relatório de perspectivas para 2027 que 9 dos 10 maiores projetos do setor financeiro cripto fizeram recompra ou queima de tokens em 2026. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261221-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:230265556</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/230265556/3ac8322ef4c5b134994aef86d325bbcf.mp3" length="940978" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 08:35:06 +0000</pubDate>
+      <itunes:duration>78</itunes:duration>
     </item>
   </channel>
 </rss>
