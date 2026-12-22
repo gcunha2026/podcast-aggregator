@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:37:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:01:58 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -2957,6 +2957,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/230265556/3ac8322ef4c5b134994aef86d325bbcf.mp3" length="940978" type="audio/mpeg"/>
       <pubDate>Mon, 21 Dec 2026 08:35:06 +0000</pubDate>
       <itunes:duration>78</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 22/12: Bridge, Receita e Coreia do Sul</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2212-bridge-receita</link>
+      <description>&lt;p&gt;A Bridge, empresa de stablecoins da Stripe, recebeu da OCC, que supervisiona os bancos nacionais dos Estados Unidos, a aprovação final, com condições, para abrir um banco em Nova York. No Brasil, a Receita Federal publicou em 21/12 uma lista de 516 criptoativos para a DeCripto, a declaração mensal de cripto, e avisa que estar na lista não é reconhecimento nem recomendação. O governo da Coreia do Sul pôs no plano econômico de 2027 a regulação dos pagamentos com stablecoin entre países; é plano, não lei. E desde hoje o Report 1 da série Primitivas de DeFi, da Fintrender, sobre ações tokenizadas, está aberto a todos. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261222-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:230424920</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/230424920/8f7bc9ed37e6ff58791385bf396b1df2.mp3" length="741281" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 09:00:23 +0000</pubDate>
+      <itunes:duration>62</itunes:duration>
     </item>
   </channel>
 </rss>
