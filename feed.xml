@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:01:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:43:28 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -2966,6 +2966,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/230424920/8f7bc9ed37e6ff58791385bf396b1df2.mp3" length="741281" type="audio/mpeg"/>
       <pubDate>Tue, 22 Dec 2026 09:00:23 +0000</pubDate>
       <itunes:duration>62</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 23/12: Ethereum, Aave e Jupiter</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2312-ethereum-aave</link>
+      <description>&lt;p&gt;A Ethereum decidiu em 22/12, na reunião dos desenvolvedores, que o próximo upgrade, o Izar, terá como peça principal um desenho resistente a computador quântico. A Aave, plataforma de empréstimos em cripto, aprovou um limitador para a alta dos tetos de empréstimo; a execução ainda está na fila. A DAO da Jupiter, da rede Solana, vota até 27/12 se corta pela metade ou encerra em 2027 as recompensas de staking do JUP. Em 22/12, o bitcoin subiu 6,6% e o ether, 4%. Hoje saem o PIB dos Estados Unidos e, no Brasil, o IPCA-15 de dezembro, do IBGE. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261223-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:230579530</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/230579530/fadbbba4f8d0cb0317527555975d539a.mp3" length="656324" type="audio/mpeg"/>
+      <pubDate>Wed, 23 Dec 2026 08:42:33 +0000</pubDate>
+      <itunes:duration>55</itunes:duration>
     </item>
   </channel>
 </rss>
