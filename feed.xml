@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:40:44 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -2975,6 +2975,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/230579530/fadbbba4f8d0cb0317527555975d539a.mp3" length="656324" type="audio/mpeg"/>
       <pubDate>Wed, 23 Dec 2026 08:42:33 +0000</pubDate>
       <itunes:duration>55</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 24/12: stablecoins nos EUA, Aster e Paribu</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2412-stablecoins-nos</link>
+      <description>&lt;p&gt;O Tesouro dos Estados Unidos publicou em 23/12 a regra final do GENIUS Act que define quando o regime de stablecoin de um estado americano vale como o federal. Em 22/12, a OCC, que supervisiona os bancos nacionais dos EUA, disse que estuda rever a reserva de 12 meses de despesas exigida dos emissores. A Aster, plataforma descentralizada de derivativos, propôs queimar 100% do ASTER que recompra com as taxas, que hoje vai para quem faz staking. A Paribu, corretora de cripto da Turquia, perdeu cerca de US$ 13,6 mi das carteiras quentes na noite de 22/12; os saques voltaram em 23/12, e o CEO diz que a empresa cobre todas as perdas. Em 23/12, o bitcoin caiu 2% e o ether, 1,3%. Hoje, véspera de Natal, a bolsa de Nova York fecha mais cedo, às 15h de Brasília. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261224-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:230741022</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/230741022/1678c9b378d7199a6e3d15357a5934a9.mp3" length="706177" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 10:39:20 +0000</pubDate>
+      <itunes:duration>59</itunes:duration>
     </item>
   </channel>
 </rss>
