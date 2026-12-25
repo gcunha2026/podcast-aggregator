@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:40:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:53:58 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -2984,6 +2984,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/230741022/1678c9b378d7199a6e3d15357a5934a9.mp3" length="706177" type="audio/mpeg"/>
       <pubDate>Thu, 24 Dec 2026 10:39:20 +0000</pubDate>
       <itunes:duration>59</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 25/12: Scroll, Butter Network e stablecoins</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2512-scroll-butter</link>
+      <description>&lt;p&gt;A DAO da Scroll, rede de segunda camada da Ethereum, aprovou em 24/12 transformar a rede numa rede privada para aplicações de IA. Os aplicativos DeFi deixam de ser suportados depois da atualização, e a Scroll orienta os usuários a tirar os ativos antes de 01/01. Um ataque à Butter Network, ponte entre redes, levou cerca de US$ 3,2 mi de carteiras que tinham dado autorizações antigas ao contrato da plataforma. Em 7 dias, o USDT, da Tether, de El Salvador, encolheu US$ 2 bi, enquanto o USDe, da Ethena, de Portugal, e o RLUSD, da Ripple, americana, cresceram. Em 24/12, o bitcoin subiu 4,6% e o ether, 2,3%; no mesmo dia, Estados Unidos e China estenderam a trégua comercial. Hoje, Natal, a bolsa de Nova York não abre. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261225-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:230854080</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/230854080/fa1ffd41185a0871db305db76383ec74.mp3" length="743167" type="audio/mpeg"/>
+      <pubDate>Fri, 25 Dec 2026 08:52:37 +0000</pubDate>
+      <itunes:duration>62</itunes:duration>
     </item>
   </channel>
 </rss>
