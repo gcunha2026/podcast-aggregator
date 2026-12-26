@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:53:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:50:01 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -2992,6 +2992,15 @@
       <guid isPermaLink="false">substack:post:230854080</guid>
       <enclosure url="https://api.substack.com/feed/podcast/230854080/fa1ffd41185a0871db305db76383ec74.mp3" length="743167" type="audio/mpeg"/>
       <pubDate>Fri, 25 Dec 2026 08:52:37 +0000</pubDate>
+      <itunes:duration>62</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 26/12: Coinbase, Aave e stablecoin de iene</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2612-coinbase-aave</link>
+      <description>&lt;p&gt;A Coinbase, corretora de cripto americana, confirmou em 25/12 que uma falha no processamento de depósitos foi usada para tirar dinheiro do caixa da própria empresa. A Coinbase diz que os clientes não foram afetados e não deu valor; um analista apontou saques de cerca de US$ 80 mi. A DAO da Aave vota até hoje, às 12h56 de Brasília, a entrada do USAT, a stablecoin da Tether, de El Salvador, para o mercado dos EUA, no cofre de stablecoins do app da Aave. No Japão, a stablecoin de iene do grupo SBI abre depósitos e saques na Ethereum em 06/01. No Natal, o bitcoin subiu 1,4% e passou dos US$ 50 mil durante o dia, pela primeira vez desde 10/12. O ether subiu 1,8%. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261226-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:230959164</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/230959164/14397db360816cef455335b7509353c2.mp3" length="744106" type="audio/mpeg"/>
+      <pubDate>Sat, 26 Dec 2026 08:48:37 +0000</pubDate>
       <itunes:duration>62</itunes:duration>
     </item>
   </channel>
