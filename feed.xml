@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:50:01 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:49:15 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -3001,6 +3001,15 @@
       <guid isPermaLink="false">substack:post:230959164</guid>
       <enclosure url="https://api.substack.com/feed/podcast/230959164/14397db360816cef455335b7509353c2.mp3" length="744106" type="audio/mpeg"/>
       <pubDate>Sat, 26 Dec 2026 08:48:37 +0000</pubDate>
+      <itunes:duration>62</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 27/12: Coinbase, Binance e Ethereum</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2712-coinbase-binance</link>
+      <description>&lt;p&gt;Os cerca de US$ 80 mi levados da Coinbase no Natal passam do lucro operacional da empresa no 3º trimestre inteiro: US$ 61,7 mi. A Coinbase não divulgou o valor e diz que os clientes não foram afetados. Na Binance, hackers da Coreia do Norte invadiram computadores de dois executivos quase um ano antes do roubo de outubro, revelou o Wall Street Journal, jornal americano. A Binance diz que tratou as invasões na época. Já a Ethereum vai se proteger de um ataque que ainda nem existe: a partir de 07/01, desliga a punição por voto duplo, de olho nos computadores quânticos. Em 26/12, o bitcoin caiu 1,1%. No ano, a queda passa de 43%. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261227-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:231086833</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/231086833/38abae7e5ef443787cd86946166b9c0b.mp3" length="738744" type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 08:48:20 +0000</pubDate>
       <itunes:duration>62</itunes:duration>
     </item>
   </channel>
