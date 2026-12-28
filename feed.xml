@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:49:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:55:35 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -3011,6 +3011,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/231086833/38abae7e5ef443787cd86946166b9c0b.mp3" length="738744" type="audio/mpeg"/>
       <pubDate>Sun, 27 Dec 2026 08:48:20 +0000</pubDate>
       <itunes:duration>62</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 28/12: ataques no Natal, Jupiter e Mt. Gox</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2812-ataques-no-natal</link>
+      <description>&lt;p&gt;Dez ataques a projetos de cripto em três dias de Natal, de 24 a 26/12: cerca de US$ 89,8 mi, a maior parte na Coinbase, pela base de ataques da DefiLlama. Nos mesmos dias dos anos anteriores, o máximo foram 3. Na Jupiter, quem faz staking podia ficar com metade das recompensas de 2027 ou com nada. Com 82,8% dos votos, venceu a metade: 100 mi de JUP no ano, em vez de 200 mi. O bitcoin fechou 27/12 quase estável (−0,1%) e caiu 2,6% nesta madrugada, para US$ 48 mil. A Mt. Gox, corretora japonesa que quebrou em 2014, moveu cerca de 34.358 BTC (US$ 1,66 bi), a primeira grande movimentação em meses. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261228-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:231243695</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/231243695/ca289418c269a21b456149361e64e627.mp3" length="728709" type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 08:54:32 +0000</pubDate>
+      <itunes:duration>61</itunes:duration>
     </item>
   </channel>
 </rss>
