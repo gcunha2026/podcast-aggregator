@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:55:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:39:55 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -3020,6 +3020,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/231243695/ca289418c269a21b456149361e64e627.mp3" length="728709" type="audio/mpeg"/>
       <pubDate>Mon, 28 Dec 2026 08:54:32 +0000</pubDate>
       <itunes:duration>61</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 29/12: Strategy, Aave, Coinbase e Coreia do Sul</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-2912-strategy-aave</link>
+      <description>&lt;p&gt;A Strategy, empresa americana com mais bitcoin no caixa, levantou US$ 300 mi na semana do Natal. E comprou zero bitcoin: a maior parte foi para recomprar as próprias ações. Na Aave, a DAO aprovou cobrir com o próprio caixa até 75% do rombo do ataque à Kelp, de abril, sem vender o próprio token. Na Coinbase, o ataque de Natal teve 19 meses de preparo, estima uma empresa de análise de blockchain. O bitcoin fechou 28/12 quase estável (−0,5%), a US$ 49 mil. E a Coreia do Sul abre em janeiro os pedidos de bancos e financeiras para testar blockchain. Stablecoin, ainda não. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261229-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:231411165</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/231411165/5f70df36a5bb0558cf835ba993289e50.mp3" length="702406" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 09:35:27 +0000</pubDate>
+      <itunes:duration>58</itunes:duration>
     </item>
   </channel>
 </rss>
