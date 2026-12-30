@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:39:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:40:44 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -3029,6 +3029,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/231411165/5f70df36a5bb0558cf835ba993289e50.mp3" length="702406" type="audio/mpeg"/>
       <pubDate>Tue, 29 Dec 2026 09:35:27 +0000</pubDate>
       <itunes:duration>58</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 30/12: Brasil Bitcoin, Hashdex e Coinbase</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-3012-brasil-bitcoin</link>
+      <description>&lt;p&gt;A Brasil Bitcoin, corretora brasileira, foi atacada em 29/12 e suspendeu o acesso à plataforma. Sem valor confirmado pela corretora, as estimativas vão de US$ 4 mi a US$ 6,7 mi. No Brasil, a Hashdex lançou na B3 um ETF que carrega a ação preferencial STRC da Strategy, sem nenhum bitcoin dentro. Distribui em reais todo mês, sem garantia de renda. A Coinbase confirmou que o ataque de Natal custou US$ 87,5 mi do próprio caixa, sem afetar clientes, segundo a empresa. E na sexta, 01/01, entra em vigor uma regra do Banco Central do Brasil: envio de cripto acima de US$ 10 mil ao exterior ou à própria carteira espera 24 horas. Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261230-podcast Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:231581005</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/231581005/d3c9171bde834d9ec6a3317b79fd9d0a.mp3" length="706172" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 09:35:28 +0000</pubDate>
+      <itunes:duration>59</itunes:duration>
     </item>
   </channel>
 </rss>
