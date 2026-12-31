@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:40:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:38:29 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -3038,6 +3038,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/231581005/d3c9171bde834d9ec6a3317b79fd9d0a.mp3" length="706172" type="audio/mpeg"/>
       <pubDate>Wed, 30 Dec 2026 09:35:28 +0000</pubDate>
       <itunes:duration>59</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 31/12: Upbit, Bittensor e Nova York</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-3112-upbit-bittensor</link>
+      <description>&lt;p&gt;A Coreia do Sul barrou um negócio de mais de US$ 11 bi em cripto: o órgão antitruste do país proibiu a Naver Financial de comprar a Dunamu, dona da Upbit, a maior corretora coreana. Motivo: concentração em pagamentos, corretora e numa futura stablecoin em won. Um atacante invadiu seis contas da Bittensor, rede de inteligência artificial descentralizada, e tirou cerca de US$ 39 mi em TAO, pelas estimativas. A rede parou por cerca de 11 horas. E a regra final de stablecoins do regulador financeiro de Nova York vale a partir de 18/01, junto com o GENIUS Act, a lei federal dos EUA.&lt;/p&gt;&lt;p&gt;Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20261231-podcast&lt;/p&gt;&lt;p&gt;Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:231756221</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/231756221/d2cb1c8165011d4a26aa08227fcfdde0.mp3" length="669176" type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 09:35:27 +0000</pubDate>
+      <itunes:duration>56</itunes:duration>
     </item>
   </channel>
 </rss>
