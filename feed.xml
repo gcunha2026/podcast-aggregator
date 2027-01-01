@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:38:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:42:16 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -3047,6 +3047,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/231756221/d2cb1c8165011d4a26aa08227fcfdde0.mp3" length="669176" type="audio/mpeg"/>
       <pubDate>Thu, 31 Dec 2026 09:35:27 +0000</pubDate>
       <itunes:duration>56</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 01/01: CVM, Brasil Bitcoin e Bittensor</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-0101-cvm-brasil-bitcoin</link>
+      <description>&lt;p&gt;A CVM, reguladora do mercado de capitais do Brasil, mandou a gestora de um fundo parar de receber recursos ou cripto sem origem comprovada, por indícios de uso do fundo em operações com cripto de terceiros. Se descumprir, multa de R$ 40 mil por dia. É medida cautelar, não julgamento. A Brasil Bitcoin, corretora brasileira atacada em 29/12, diz que os clientes não terão prejuízo. A falha usada no ataque à Bittensor tinha correção publicada 15 dias antes. E começam hoje as regras do Banco Central do Brasil: acima de US$ 10 mil, o envio de cripto ao exterior ou à carteira própria espera 24 horas depois da chegada dos recursos.&lt;/p&gt;&lt;p&gt;Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20270101-podcast&lt;/p&gt;&lt;p&gt;Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:231914316</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/231914316/caa89232e0b3b6793b50ab2b53ea30e9.mp3" length="678875" type="audio/mpeg"/>
+      <pubDate>Fri, 01 Jan 2027 09:35:27 +0000</pubDate>
+      <itunes:duration>57</itunes:duration>
     </item>
   </channel>
 </rss>
