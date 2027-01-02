@@ -13,7 +13,7 @@
       <link>https://www.fintrender.com/podcast</link>
     </image>
     <language>pt</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:42:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:38:01 +0000</lastBuildDate>
     <itunes:author>Fintrender</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://substackcdn.com/feed/podcast/1420294/07201fb88f0e33a8250ff2961627e485.jpg"/>
@@ -3056,6 +3056,15 @@
       <enclosure url="https://api.substack.com/feed/podcast/231914316/caa89232e0b3b6793b50ab2b53ea30e9.mp3" length="678875" type="audio/mpeg"/>
       <pubDate>Fri, 01 Jan 2027 09:35:27 +0000</pubDate>
       <itunes:duration>57</itunes:duration>
+    </item>
+    <item>
+      <title>Diário da Lupa 02/01: Relay, ETFs de bitcoin e Aave</title>
+      <link>https://newsletter.fintrender.com/p/diario-da-lupa-0201-relay-etfs-de</link>
+      <description>&lt;p&gt;No primeiro dia de 2027, a Relay, ponte entre blockchains, perdeu cerca de US$ 12 milhões num ataque, segundo a própria empresa. A maior parte era capital dela, usado para executar trocas. Os ETFs de bitcoin dos Estados Unidos fecharam 2026 com saída de US$ 7,3 bilhões, o primeiro ano negativo desde a estreia. A DAO da Aave aprovou, sem nenhum voto contra, tirar a manutenção garantida das versões antigas. E a Alby, carteira de bitcoin, desligou os sistemas nesta madrugada depois que invasores acessaram parte deles. Ainda não disse se houve perda de fundos.&lt;/p&gt;&lt;p&gt;Os detalhes e os links estão na aba Diário da Lupa, da Fintrender: https://fintrender.com/pt/lupa/diario?utm_source=substack&amp;amp;utm_medium=podcast&amp;amp;utm_campaign=diario&amp;amp;utm_content=20270102-podcast&lt;/p&gt;&lt;p&gt;Não é recomendação de investimento.&lt;/p&gt; &lt;br /&gt;&lt;br /&gt;This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit &lt;a href="https://newsletter.fintrender.com?utm_medium=podcast&amp;#38;utm_campaign=CTA_1"&gt;newsletter.fintrender.com&lt;/a&gt;</description>
+      <guid isPermaLink="false">substack:post:232069736</guid>
+      <enclosure url="https://api.substack.com/feed/podcast/232069736/17c8de2205fb9b21c5903cbfba6ee373.mp3" length="733125" type="audio/mpeg"/>
+      <pubDate>Sat, 02 Jan 2027 09:35:29 +0000</pubDate>
+      <itunes:duration>61</itunes:duration>
     </item>
   </channel>
 </rss>
